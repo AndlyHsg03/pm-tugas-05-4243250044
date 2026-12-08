@@ -24,6 +24,8 @@ Aplikasi Flutter satu halaman untuk menampilkan informasi usaha kuliner **Dapur 
 
 Tampilan aplikasi menggunakan latar gelap, gambar usaha dengan sudut membulat, tombol berwarna peach, kartu kontak, dan daftar menu yang dapat digulir. Warna antarmuka menyesuaikan mode sistem.
 
+![Tampilan aplikasi Dapur Opung Medan dalam mode gelap](screenshots/aplikasi-dapur-opung-medan.png)
+
 ## Diagram Widget Tree
 
 `(S)` = `StatelessWidget`, `(F)` = `StatefulWidget`
